@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Johnson",
+    "email": "sarah@company.com",
+    "department": "HR",
+    "position": "HR Manager"
+  },
+  {
+    "id": 2,
+    "name": "Michael Brown",
+    "email": "michael@company.com",
+    "department": "IT",
+    "position": "Software Developer"
+  },
+  {
+    "id": 3,
+    "name": "Emily Davis",
+    "email": "emily@company.com",
+    "department": "Finance",
+    "position": "Financial Analyst"
+  }
+]

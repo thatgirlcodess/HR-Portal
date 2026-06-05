@@ -1,0 +1,8 @@
+[
+  {
+    "id": 1,
+    "employee": "Michael Brown",
+    "leaveType": "Vacation",
+    "status": "Pending"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "email": "hr@company.com",
+    "password": "HRPortal2026!",
+    "role": "HR"
+  },
+  {
+    "id": 2,
+    "email": "employee@company.com",
+    "password": "Employee2026!",
+    "role": "Employee"
+  }
+]
